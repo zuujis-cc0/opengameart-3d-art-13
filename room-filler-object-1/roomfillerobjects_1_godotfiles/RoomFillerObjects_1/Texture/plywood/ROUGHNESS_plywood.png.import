@@ -1,0 +1,35 @@
+[remap]
+
+importer="texture"
+type="StreamTexture"
+path="res://.import/ROUGHNESS_plywood.png-418d5a82d4d1a87fa981b4cab8d6ff56.stex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://RoomFillerObjects_1/Texture/plywood/ROUGHNESS_plywood.png"
+dest_files=[ "res://.import/ROUGHNESS_plywood.png-418d5a82d4d1a87fa981b4cab8d6ff56.stex" ]
+
+[params]
+
+compress/mode=0
+compress/lossy_quality=0.7
+compress/hdr_mode=0
+compress/bptc_ldr=0
+compress/normal_map=0
+flags/repeat=0
+flags/filter=true
+flags/mipmaps=false
+flags/anisotropic=false
+flags/srgb=2
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/HDR_as_SRGB=false
+process/invert_color=false
+process/normal_map_invert_y=false
+stream=false
+size_limit=0
+detect_3d=true
+svg/scale=1.0

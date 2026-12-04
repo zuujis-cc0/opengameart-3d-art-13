@@ -1,0 +1,121 @@
+[gd_scene load_steps=31 format=2]
+
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Paddle.tscn" type="PackedScene" id=1]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/BrokenPallet_3.tscn" type="PackedScene" id=2]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Box.tscn" type="PackedScene" id=3]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/LadderPlank_1.tscn" type="PackedScene" id=4]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Shelf_1.tscn" type="PackedScene" id=5]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Sign_2.tscn" type="PackedScene" id=6]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Chair_1.tscn" type="PackedScene" id=7]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Container_1.tscn" type="PackedScene" id=8]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Container_3.tscn" type="PackedScene" id=9]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/LadderPlank_2.tscn" type="PackedScene" id=10]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Pallet_3.tscn" type="PackedScene" id=11]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Shelf_2.tscn" type="PackedScene" id=12]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/BrokenPallet_1.tscn" type="PackedScene" id=13]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/LadderPlank_3.tscn" type="PackedScene" id=14]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Pallet_4.tscn" type="PackedScene" id=15]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Shelf_3.tscn" type="PackedScene" id=16]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/BrokenPlywood.tscn" type="PackedScene" id=17]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Pallet_2.tscn" type="PackedScene" id=18]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Container_2.tscn" type="PackedScene" id=19]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Pallet_1.tscn" type="PackedScene" id=20]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/plywood_1.tscn" type="PackedScene" id=21]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Wood.tscn" type="PackedScene" id=22]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Sign_1.tscn" type="PackedScene" id=23]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/BrokenPallet_4.tscn" type="PackedScene" id=24]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/BrokenPallet_2.tscn" type="PackedScene" id=25]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Box_Side_1.tscn" type="PackedScene" id=26]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/LadderPlank_4.tscn" type="PackedScene" id=27]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Chair_2.tscn" type="PackedScene" id=28]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Shelf_4.tscn" type="PackedScene" id=29]
+[ext_resource path="res://RoomFillerObjects_1/Scenes/FillerObjects/Container_4.tscn" type="PackedScene" id=30]
+
+[node name="WoodenFillObjects" type="Spatial"]
+
+[node name="Container_4" parent="." instance=ExtResource( 30 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.816009, 0, 3.46903 )
+
+[node name="PalletCube_2" parent="." instance=ExtResource( 18 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.03004 )
+
+[node name="Container_2" parent="." instance=ExtResource( 19 )]
+
+[node name="PalletCube_1" parent="." instance=ExtResource( 20 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -3.609 )
+
+[node name="plywood_1" parent="." instance=ExtResource( 21 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3.898 )
+
+[node name="Wood" parent="." instance=ExtResource( 22 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.32125 )
+
+[node name="LadderPlank_2" parent="." instance=ExtResource( 10 )]
+transform = Transform( -0.977541, 0, 0.210745, 0, 1, 0, -0.210745, 0, -0.977541, 5.75224, -4.76837e-07, 1.56437 )
+
+[node name="LadderPlank_1" parent="." instance=ExtResource( 4 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.4192, -4.76837e-07, 4.25472 )
+
+[node name="Chair_2" parent="." instance=ExtResource( 28 )]
+transform = Transform( 0.929667, 0, 0.3684, 0, 1, 0, -0.3684, 0, 0.929667, 0.284744, 0, 6.11088 )
+
+[node name="Container_1" parent="." instance=ExtResource( 8 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.25321, 0, 4.59054 )
+
+[node name="Sign_1" parent="." instance=ExtResource( 23 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 1.52282, 0, -2.89372 )
+
+[node name="PalletCube_3" parent="." instance=ExtResource( 11 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.98764, 0, 2.95495 )
+
+[node name="PalletCube_4" parent="." instance=ExtResource( 15 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.37698, 0, 2.95299 )
+
+[node name="Chair_1" parent="." instance=ExtResource( 7 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.57108, 0, 4.72688 )
+
+[node name="Container_3" parent="." instance=ExtResource( 9 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 3.35731, 0, 0.92147 )
+
+[node name="Paddle" parent="." instance=ExtResource( 1 )]
+
+[node name="ShelfCube_1" parent="." instance=ExtResource( 5 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.53878, 0, 0 )
+
+[node name="ShelfCube_4" parent="." instance=ExtResource( 29 )]
+transform = Transform( -0.0889813, 0, 0.996033, 0, 1, 0, -0.996033, 0, -0.0889813, -2.31395, 0, 3.71092 )
+
+[node name="Box_Side_1" parent="." instance=ExtResource( 26 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 4.9817 )
+
+[node name="Sign_2" parent="." instance=ExtResource( 6 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.16956, 0, -4.28402 )
+
+[node name="LadderPlank_3" parent="." instance=ExtResource( 14 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 6.80471, 0, 2.91545 )
+
+[node name="ShelfCube_2" parent="." instance=ExtResource( 12 )]
+transform = Transform( 0.472259, 0, 0.88146, 0, 1, 0, -0.88146, 0, 0.472259, -3.70666, 0, 3.35652 )
+
+[node name="ShelfCube_3" parent="." instance=ExtResource( 16 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52089, 0, -2.53273 )
+
+[node name="LadderPlank_4" parent="." instance=ExtResource( 27 )]
+
+[node name="Box" parent="." instance=ExtResource( 3 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6254, 0, 0 )
+
+[node name="BrokenPlywood" parent="." instance=ExtResource( 17 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 5.44653, 0, -0.67506 )
+
+[node name="BrokenPallet_4" parent="." instance=ExtResource( 24 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 2.06981, 0, 1.2929 )
+
+[node name="BrokenPallet_3" parent="." instance=ExtResource( 2 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 4.27655, 0, 4.07933 )
+
+[node name="BrokenPallet_1" parent="." instance=ExtResource( 13 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 3.69398, 0, 2.01678 )
+
+[node name="BrokenPallet_2" parent="." instance=ExtResource( 25 )]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -5.17454, 4.76837e-07, 0.138273 )

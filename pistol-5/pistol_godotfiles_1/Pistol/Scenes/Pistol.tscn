@@ -1,0 +1,19 @@
+[gd_scene load_steps=2 format=2]
+
+[ext_resource path="res://Pistol/Scenes/Pistol_Mesh.tscn" type="PackedScene" id=1]
+
+[node name="Pistol" type="Spatial"]
+
+[node name="Pistol_Mesh" parent="." instance=ExtResource( 1 )]
+
+[node name="OmniLight" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0694017, 0.15177, 0.416436 )
+
+[node name="OmniLight2" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, 0.234232, 0.0358754, -0.0734931 )
+
+[node name="OmniLight3" type="OmniLight" parent="."]
+transform = Transform( 1, 0, 0, 0, 1, 0, 0, 0, 1, -0.501878, 0.159115, -0.183941 )
+
+[node name="Camera" type="Camera" parent="."]
+transform = Transform( -0.82656, 0.259476, -0.49947, 0, 0.887397, 0.461005, 0.562848, 0.381049, -0.733487, -0.0948117, 0.151023, -0.163603 )
